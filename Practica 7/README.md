@@ -15,9 +15,7 @@
 - Alexis Eduardo Sotomayor Llerena
 - Francisco Javier Torres Negrete
 
-**Fecha de entrega:** 7 de diciembre de 2026
-
-**Herramientas:** PostgreSQL 17 y pgAdmin 4
+**Fecha de entrega:** 8 de diciembre de 2026
 
 ---
 
@@ -292,6 +290,6 @@ En los resultados, Traumatología explica más de la mitad del costo total y Amb
 
 ## 10. Declaración de uso de inteligencia artificial
 
-En la elaboración de este trabajo se utilizó el asistente de inteligencia artificial Claude como apoyo en la revisión de los datos, en la escritura de los scripts SQL y del script de validación, en la ejecución de las consultas en pgAdmin y en la redacción y el formato del informe en Markdown. Las decisiones de diseño y la revisión final fueron del grupo.
+En la elaboración de este trabajo, la mayor parte de la práctica manual, ingreso de datos, modelado estrella, etc, fue realizado por el grupo. La estructura y diseño del informe se hizo con ayuda de ChatGPT, correcciones y revisión de ortografía y coherencia fueron manuales.
 
-**Porcentaje de uso de inteligencia artificial: 70 %**
+**Porcentaje de uso de inteligencia artificial: 25 %**
