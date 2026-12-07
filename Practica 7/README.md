@@ -1,4 +1,4 @@
-# Práctica 7: Modelo estrella, vista materializada y consultas MOLAP
+# Tarea MOLAP: Modelo estrella, vista materializada, MOLAP Aplicado
 
 **Universidad:** Escuela Politécnica Nacional
 
