@@ -52,7 +52,7 @@ La tarea pide construir un modelo estrella con los datos de atenciones hospitala
 | [sql](sql/) | [02_vista_materializada.sql](sql/02_vista_materializada.sql) | Vista materializada `mv_cubo_atenciones`, índices y conciliación con la tabla de hechos |
 | [sql](sql/) | [03_consultas_molap.sql](sql/03_consultas_molap.sql) | Consultas que responden las tres preguntas |
 | [validacion](validacion/) | [validar_resultados.py](validacion/validar_resultados.py) | Recalcula las respuestas en Python directamente desde el CSV |
-| [figuras](figuras/) | fig02 a fig09 | Capturas de la ejecución en pgAdmin |
+| [figuras](figuras/) | fig01 a fig09 | Diagrama del modelo estrella y capturas de la ejecución en pgAdmin |
 
 Los scripts se ejecutan en orden en el Query Tool de `Datawarehouse5`. Cada uno elimina primero los objetos que crea, así que se pueden volver a ejecutar sin errores.
 
@@ -79,82 +79,7 @@ Antes de diseñar el modelo se revisó la consistencia de los datos. La Tabla 2 
 
 El grano de la tabla de hechos es una visita. `fact_atencion` guarda como medidas el indicador de emergencia, los días de estancia y los tres costos, y se relaciona con nueve dimensiones [1]. La Figura 1 muestra el modelo y la Tabla 3 describe cada dimensión.
 
-```mermaid
-erDiagram
-    dim_fecha ||--o{ fact_atencion : fecha_key
-    dim_paciente ||--o{ fact_atencion : paciente_key
-    dim_ciudad ||--o{ fact_atencion : ciudad_key
-    dim_departamento ||--o{ fact_atencion : departamento_key
-    dim_especialidad ||--o{ fact_atencion : especialidad_key
-    dim_diagnostico ||--o{ fact_atencion : diagnostico_key
-    dim_procedimiento ||--o{ fact_atencion : procedimiento_key
-    dim_seguro ||--o{ fact_atencion : seguro_key
-    dim_resultado ||--o{ fact_atencion : resultado_key
-    fact_atencion {
-        int visit_id PK
-        int fecha_key FK
-        int paciente_key FK
-        int ciudad_key FK
-        int departamento_key FK
-        int especialidad_key FK
-        int diagnostico_key FK
-        int procedimiento_key FK
-        int seguro_key FK
-        int resultado_key FK
-        int doctor_id
-        smallint es_emergencia
-        int dias_estancia
-        numeric costo_medicina
-        numeric costo_procedimiento
-        numeric costo_total
-    }
-    dim_fecha {
-        int fecha_key PK
-        date fecha
-        int anio
-        int trimestre
-        int mes
-        varchar nombre_mes
-        varchar anio_mes
-        int dia
-        varchar dia_semana
-    }
-    dim_paciente {
-        int paciente_key PK
-        int patient_id
-        int edad
-        varchar grupo_etario
-        varchar genero
-    }
-    dim_ciudad {
-        int ciudad_key PK
-        varchar ciudad
-    }
-    dim_departamento {
-        int departamento_key PK
-        varchar departamento
-    }
-    dim_especialidad {
-        int especialidad_key PK
-        varchar especialidad
-    }
-    dim_diagnostico {
-        int diagnostico_key PK
-        varchar diagnostico
-    }
-    dim_procedimiento {
-        int procedimiento_key PK
-        varchar procedimiento
-    }
-    dim_seguro {
-        int seguro_key PK
-        varchar tipo_seguro
-    }
-    dim_resultado {
-        int resultado_key PK
-        varchar resultado
-    }
-```
+[![Modelo estrella](figuras/fig01_modelo_estrella.png)](figuras/fig01_modelo_estrella.png)
 
 **Figura 1.** Modelo estrella de atenciones hospitalarias, con `fact_atencion` al centro y sus nueve dimensiones.
 
