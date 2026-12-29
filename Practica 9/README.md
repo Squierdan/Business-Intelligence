@@ -536,6 +536,6 @@ Los dos clasificadores escritos en Python dan las mismas predicciones que Weka, 
 
 ## 11. Declaración de uso de inteligencia artificial
 
-En la elaboración de este trabajo se utilizó el asistente de inteligencia artificial Claude para el análisis de la guía, la ejecución de los modelos en Weka y la toma de capturas, la escritura de los scripts del punto extra y de validación, y la redacción del informe.
+En la elaboración de este trabajo se utilizó el asistente de inteligencia artificial Claude para la elaboración del informe, el resto de la práctica como ingreso de datos, configuración, paso a paso, capturas fue realizado por el grupo.
 
-**Porcentaje de uso de inteligencia artificial: 30 %**
+**Porcentaje de uso de inteligencia artificial: 20 %**
