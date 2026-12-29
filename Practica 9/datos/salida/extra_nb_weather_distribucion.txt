@@ -1,0 +1,7 @@
+
+
+=== Predictions on test data ===
+
+    inst#     actual  predicted error distribution
+        1           1:?         1:yes       *0.666644,0.333356 
+

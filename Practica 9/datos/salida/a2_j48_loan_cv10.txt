@@ -1,0 +1,62 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.trees.J48 -C 0.25 -M 2
+Relation:     loan_risk
+Instances:    1000
+Attributes:   4
+              Age
+              Income
+              Loan_History
+              Loan_Decision
+Test mode:    10-fold cross-validation
+
+=== Classifier model (full training set) ===
+
+J48 pruned tree
+------------------
+
+Loan_History = average
+|   Income = high
+|   |   Age = middle-aged: safe (47.0)
+|   |   Age = senior: safe (40.0)
+|   |   Age = young: risky (33.0)
+|   Income = low: risky (114.0)
+|   Income = medium
+|   |   Age = middle-aged: safe (31.0)
+|   |   Age = senior: safe (30.0)
+|   |   Age = young: risky (30.0)
+Loan_History = good: safe (355.0)
+Loan_History = poor: risky (320.0)
+
+Number of Leaves  : 	9
+
+Size of the tree : 	13
+
+
+Time taken to build model: 0 seconds
+
+=== Stratified cross-validation ===
+=== Summary ===
+
+Correctly Classified Instances        1000              100      %
+Incorrectly Classified Instances         0                0      %
+Kappa statistic                          1     
+Mean absolute error                      0     
+Root mean squared error                  0     
+Relative absolute error                  0      %
+Root relative squared error              0      %
+Total Number of Instances             1000     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 1.000    0.000    1.000      1.000    1.000      1.000    1.000     1.000     risky
+                 1.000    0.000    1.000      1.000    1.000      1.000    1.000     1.000     safe
+Weighted Avg.    1.000    0.000    1.000      1.000    1.000      1.000    1.000     1.000     
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+ 497   0 |   a = risky
+   0 503 |   b = safe
+

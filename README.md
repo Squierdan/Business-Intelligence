@@ -9,3 +9,4 @@ Prácticas de la materia Business Intelligence.
 - [Práctica Grupal_4_Grupo D](Practica%204/)
 - [Práctica Grupal 5_Grupo D](Practica%205/)
 - [Tarea MOLAP_Grupo D](Practica%207/)
+- [Práctica Grupal 9_Grupo D](Practica%209/)
